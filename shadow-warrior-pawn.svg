@@ -1,0 +1,49 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#3a1f14"/>
+      <stop offset="100%" stop-color="#0a0705"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfe4e8"/>
+      <stop offset="50%" stop-color="#8b939c"/>
+      <stop offset="100%" stop-color="#4a5057"/>
+    </linearGradient>
+  </defs>
+
+  <!-- base shadow -->
+  <ellipse cx="50" cy="93" rx="26" ry="5" fill="#000" opacity="0.5"/>
+
+  <!-- tattered cloak/body -->
+  <path d="M32 90 L28 60 Q26 40 38 30 L62 30 Q74 40 72 60 L68 90
+           Q60 86 54 88 L58 78 L50 82 L42 78 L46 88 Q40 86 32 90 Z"
+        fill="url(#glow)" stroke="#000" stroke-width="1.5"/>
+
+  <!-- spiked shoulder armor -->
+  <path d="M30 38 L20 32 L24 44 L34 42 Z" fill="#20140d" stroke="#000" stroke-width="1"/>
+  <path d="M70 38 L80 32 L76 44 L66 42 Z" fill="#20140d" stroke="#000" stroke-width="1"/>
+
+  <!-- head / helm -->
+  <path d="M50 8 C40 8 34 16 35 26 C35 33 41 38 50 38 C59 38 65 33 65 26
+           C66 16 60 8 50 8 Z" fill="#161010" stroke="#000" stroke-width="1.5"/>
+
+  <!-- horns -->
+  <path d="M36 16 C30 12 27 5 28 1 C33 4 37 10 39 15 Z" fill="#3d2a1c"/>
+  <path d="M64 16 C70 12 73 5 72 1 C67 4 63 10 61 15 Z" fill="#3d2a1c"/>
+
+  <!-- glowing eyes -->
+  <ellipse cx="43" cy="25" rx="2.6" ry="1.6" fill="#ff5a2a"/>
+  <ellipse cx="57" cy="25" rx="2.6" ry="1.6" fill="#ff5a2a"/>
+
+  <!-- sword arm -->
+  <path d="M68 46 L82 34" stroke="#20140d" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(82,34) rotate(-38)">
+    <rect x="-2" y="-3" width="34" height="6" rx="1.5" fill="url(#steel)" stroke="#2b2f33" stroke-width="0.8"/>
+    <rect x="-9" y="-4.5" width="8" height="9" rx="1.5" fill="#4a3320" stroke="#000" stroke-width="0.6"/>
+    <rect x="-11" y="-1" width="3" height="2" fill="#8b939c"/>
+  </g>
+
+  <!-- shield arm -->
+  <path d="M32 46 L20 40" stroke="#20140d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M8 30 L20 26 L24 40 L14 46 Z" fill="#1c1512" stroke="#000" stroke-width="1"/>
+</svg>
